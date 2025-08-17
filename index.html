@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lina's English Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #004080;
+            margin-bottom: 40px;
+        }
+
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px 50px;
+            /* vertical y horizontal */
+        }
+
+        .card {
+            width: 100%;
+            max-width: 350px;
+            /* Máximo ancho */
+            max-height: 600px;
+            /* Máximo alto */
+            overflow: auto;
+            /* Agrega scroll si el contenido excede */
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .card img,
+        .card iframe {
+            max-width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        .card-header {
+            background-color: #004080;
+            color: white;
+            padding: 16px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .card-body {
+            padding: 16px;
+            display: block;
+            /* Ahora siempre visible */
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        .pdf-preview img {
+            max-width: 100%;
+            max-height: 500px;
+            object-fit: contain;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .card-footer {
+            padding: 16px;
+            background-color: #e6e6e6;
+            text-align: center;
+        }
+
+        .card-footer a {
+            text-decoration: none;
+            color: #004080;
+            font-weight: 600;
+        }
+
+        .card-footer a:hover {
+            color: #0073e6;
+        }
+
+        .site-footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            font-size: 0.95em;
+            border-top: 4px solid #e6e6e6;
+        }
+
+        .site-footer a {
+            color: #e6e6e6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .site-footer a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .footer-content p {
+            margin: 8px 0;
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                width: calc(50% - 20px);
+                /* 2 por fila */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                width: 100%;
+                /* 1 por fila */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Lina's English Portfolio</h1>
+
+    <div class="card-container">
+
+        <!-- Card 1: Video -->
+        <div class="card" id="card1" style="grid-area: card1;">
+            <div class="card-header">🎥 Entrevista Virtual <br> GA2-240202501-AA1-EV02</div>
+            <div class="card-body">
+                <div class="video-container">
+                    <iframe
+                        src="https://soysena-my.sharepoint.com/personal/lina_msierrat_soy_sena_edu_co/_layouts/15/embed.aspx?UniqueId=875da997-e21c-4de3-a637-efb7d6aaeb85&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create"
+                        width="100%" height="320" frameborder="0" scrolling="no" allowfullscreen
+                        title="Video entrevista virtual. GA2-240202501-AA1-EV02 - Lina Maria Sierra.mp4">
+                    </iframe>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://soysena-my.sharepoint.com/personal/lina_msierrat_soy_sena_edu_co/_layouts/15/embed.aspx?UniqueId=875da997-e21c-4de3-a637-efb7d6aaeb85"
+                    target="_blank">
+                    View Full completo
+                </a>
+            </div>
+        </div>
+
+        <!-- Card 2: PDF -->
+        <div class="card" id="card2" style="grid-area: card2;">
+            <div class="card-header">📝 Folleto <br> GA1-240202501-AA1-EV03</div>
+            <div class="card-body">
+                <div class="pdf-preview">
+                    <img src="Img/folleto.png" alt="folleto" width="600">
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://drive.google.com/file/d/1k7Iy7KJi02tdzJ2fM4b7J1xZMOz-hJ5o/view?usp=drive_link"
+                    target="_blank"> View Full Document 👁</a>
+            </div>
+        </div>
+
+        <!-- Card 3: PDF -->
+        <div class="card" id="card3" style="grid-area: card3;">
+            <div class="card-header">✍️ Cronica <br> GA2-240202501-AA1-EV03</div>
+            <div class="card-body">
+                <div class="pdf-preview">
+                    <img src="Img/cronica.png" alt="folleto" width="600">
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://drive.google.com/file/d/1O9XZVugrHUWBwE5DpmCRmDHu1CabheSU/view?usp=sharing"
+                    target="_blank">View Full Document 👁</a>
+            </div>
+        </div>
+
+        <!-- Card 4:  presentación-->
+        <div class="card" id="card4" style="grid-area: card4;">
+            <div class="card-header">🎥 Presentación <br> GA2-240202501-AA2-EV02 </div>
+            <div class="card-body">
+                <div class="video-container">
+                    <iframe
+                        src="https://soysena-my.sharepoint.com/personal/lina_msierrat_soy_sena_edu_co/_layouts/15/embed.aspx?UniqueId=5a903de8-462f-4dd3-8d52-a7800eeb0359&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create"
+                        width="640" height="360" frameborder="0" scrolling="no" allowfullscreen
+                        title="The Salt Cathedral of Zipaquirá.wmv"></iframe>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://soysena-my.sharepoint.com/personal/lina_msierrat_soy_sena_edu_co/_layouts/15/embed.aspx?UniqueId=875da997-e21c-4de3-a637-efb7d6aaeb85"
+                    target="_blank">
+                    View Full completo
+                </a>
+            </div>
+        </div>
+        <!-- Card5:  Documento escrito-->
+        <div class="card" id="card5" style="grid-area: card5;">
+            <div class="card-header">📚 Documento Escrito <br> GA2-240202501-AA2-EV02 </div>
+            <div class="card-body">
+                <div class="pdf-preview">
+                    <img src="Img/escrito.png" alt="folleto" width="600px">
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://drive.google.com/file/d/1R8D0B5giMHSf2NWrW-y-2_FhB2VLTeNK/view?usp=sharing"
+                    target="_blank">View Full Document 👁</a>
+            </div>
+        </div>
+        <!-- Card 6: Audio -->
+        <div class="card" id="card5" style="grid-area: card5;">
+            <div class="card-header">🎧 Audio <br> GA3-240202501-AA1-EV02</div>
+            <div class="card-body">
+                <div class="pdf-preview">
+                    <img src="Img/audio.png" alt="folleto" width="190px">
+                </div>
+                <div class="card-footer">
+                    <audio controls>
+                        <source src="audios/Audio Lina Maria Sierra-1018484293.m4a" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://drive.google.com/file/d/1O9XZVugrHUWBwE5DpmCRmDHu1CabheSU/view?usp=sharing"
+                    target="_blank">Listen Full Audio</a>
+            </div>
+        </div>
+        <!-- Card7:  Mapa mental-->
+        <div class="card" id="card5" style="grid-area: card5;">
+            <div class="card-header">🧩 Mapa Mental <br> GA2-240202501-AA2-EV02 </div>
+            <div class="card-body">
+                <div class="pdf-preview">
+                    <img src="Img/mapamental.png" alt="folleto" width="600px">
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="https://drive.google.com/file/d/1eXwk19xGPffxS7J0nHduqA6xE4jNzBBj/view?usp=sharing"
+                    target="_blank">View Full Document 👁</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>© 2025 Lina Trujillo · Bogotá, Colombia</p>
+            <p>Análisis y Desarrollo de Software</p>
+            <p> Ficha: 2977460 </p>
+
+        </div>
+    </footer>
+
+</body>
+
+
+</html>
